@@ -1,0 +1,121 @@
+=============================================
+   CALIFRAIS CHAMPIONSHIP SOLVER (V10)
+=============================================
+
+>>> PROCESSING instance_03.csv ...
+    Run 1/10: 953.49
+    Run 2/10: 959.21
+    Run 3/10: 956.45
+    Run 4/10: 959.99
+    Run 5/10: 949.28
+    Run 6/10: 966.81
+    Run 7/10: 957.53
+    Run 8/10: 964.77
+    Run 9/10: 956.19
+    Run 10/10: 951.28
+--- Finished instance_03.csv in 5152.7s | Best: 949.28 ---
+
+>>> PROCESSING instance_04.csv ...
+    Run 1/10: 1734.01
+    Run 2/10: 1736.10
+    Run 3/10: 1710.73
+    Run 4/10: 1746.82
+    Run 5/10: 1755.56
+    Run 6/10: 1732.99
+    Run 7/10: 1479.93
+    Run 8/10: 1744.31
+    Run 9/10: 1728.84
+    Run 10/10: 1756.56
+--- Finished instance_04.csv in 2662.6s | Best: 1479.93 ---
+
+>>> PROCESSING instance_05.csv ...
+    Run 1/10: 2190.08
+    Run 2/10: 2263.10
+    Run 3/10: 2201.89
+    Run 4/10: 1959.41
+    Run 5/10: 2215.91
+    Run 6/10: 2210.72
+    Run 7/10: 2238.91
+    Run 8/10: 2214.03
+    Run 9/10: 2206.31
+    Run 10/10: 2220.05
+--- Finished instance_05.csv in 3140.2s | Best: 1959.41 ---
+
+>>> PROCESSING instance_06.csv ...
+    Run 1/10: 2973.34
+    Run 2/10: 3007.93
+    Run 3/10: 3040.94
+    Run 4/10: 2991.11
+    Run 5/10: 3010.76
+    Run 6/10: 3018.05
+    Run 7/10: 3005.06
+    Run 8/10: 2738.67
+    Run 9/10: 3014.91
+    Run 10/10: 3015.63
+--- Finished instance_06.csv in 2928.4s | Best: 2738.67 ---
+
+>>> PROCESSING instance_07.csv ...
+    Run 1/10: 3851.79
+    Run 2/10: 3845.89
+    Run 3/10: 3872.85
+    Run 4/10: 3878.10
+    Run 5/10: 3863.02
+    Run 6/10: 3893.36
+    Run 7/10: 3846.58
+    Run 8/10: 3856.65
+    Run 9/10: 3822.72
+    Run 10/10: 3832.32
+--- Finished instance_07.csv in 5214.5s | Best: 3822.72 ---
+
+>>> PROCESSING instance_08.csv ...
+    Run 1/10: 5638.95
+    Run 2/10: 5684.64
+    Run 3/10: 5622.64
+    Run 4/10: 5688.41
+    Run 5/10: 5662.35
+    Run 6/10: 5621.25
+    Run 7/10: 5642.46
+    Run 8/10: 5677.65
+    Run 9/10: 5678.68
+    Run 10/10: 5688.67
+--- Finished instance_08.csv in 8507.9s | Best: 5621.25 ---
+
+>>> PROCESSING instance_09.csv ...
+    Run 1/10: 6906.74
+    Run 2/10: 7022.26
+    Run 3/10: 6971.96
+    Run 4/10: 7062.96
+    Run 5/10: 6998.86
+    Run 6/10: 7051.29
+    Run 7/10: 7007.67
+    Run 8/10: 7016.57
+    Run 9/10: 7070.99
+    Run 10/10: 6998.28
+--- Finished instance_09.csv in 7964.3s | Best: 6906.74 ---
+
+>>> PROCESSING instance_10.csv ...
+    Run 1/10: 8824.81
+    Run 2/10: 8779.28
+    Run 3/10: 8866.71
+    Run 4/10: 8818.83
+    Run 5/10: 8789.45
+    Run 6/10: 8808.47
+    Run 7/10: 8755.73
+    Run 8/10: 8833.77
+    Run 9/10: 8775.77
+    Run 10/10: 8766.37
+--- Finished instance_10.csv in 7083.6s | Best: 8755.73 ---
+
+
+================ FINAL REPORT ================
+Instance             | Cost       | Time (s)
+----------------------------------------------
+instance_03.csv      | 949.28     | 5152.7
+instance_04.csv      | 1479.93    | 2662.6
+instance_05.csv      | 1959.41    | 3140.2
+instance_06.csv      | 2738.67    | 2928.4
+instance_07.csv      | 3822.72    | 5214.5
+instance_08.csv      | 5621.25    | 8507.9
+instance_09.csv      | 6906.74    | 7964.3
+instance_10.csv      | 8755.73    | 7083.6
+==============================================

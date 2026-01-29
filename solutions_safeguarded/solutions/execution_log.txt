@@ -1,0 +1,69 @@
+--- STARTING FINAL BATCH RUN: 10 INSTANCES ---
+Settings: Threshold=8000, LNS_Iterations=200
+
+[instance_01.csv] Final: 565.27 (33.4s)
+
+Saved solutions/solution_01.csv (Elapsed: 0.56 min)
+  Iter 0: Best 1262.56
+  Iter 160: Best 1001.64
+[instance_02.csv] Final: 999.54 (220.8s)
+
+Saved solutions/solution_02.csv (Elapsed: 4.24 min)
+  Iter 10: Best 2100.08
+[instance_03.csv] Final: 1689.89 (385.6s)
+
+Saved solutions/solution_03.csv (Elapsed: 10.67 min)
+  Iter 0: Best 3233.84
+  Iter 30: Best 2681.74
+  Iter 90: Best 2410.68
+  Iter 100: Best 2408.17
+  Iter 140: Best 2400.11
+[instance_04.csv] Final: 2399.27 (924.5s)
+
+Saved solutions/solution_04.csv (Elapsed: 26.07 min)
+  Iter 0: Best 3667.18
+  Iter 40: Best 3254.74
+  Iter 70: Best 3253.10
+[instance_05.csv] Final: 3247.41 (1364.1s)
+
+Saved solutions/solution_05.csv (Elapsed: 48.81 min)
+  Iter 0: Best 4683.45
+  Iter 20: Best 4012.68
+  Iter 30: Best 3870.54
+  Iter 160: Best 3834.61
+[instance_06.csv] Final: 3830.23 (3523.6s)
+
+Saved solutions/solution_06.csv (Elapsed: 107.54 min)
+  Iter 20: Best 5936.56
+  Iter 40: Best 5777.45
+  Iter 110: Best 5763.56
+  Iter 130: Best 5762.29
+[instance_07.csv] Final: 5625.55 (5700.7s)
+
+Saved solutions/solution_07.csv (Elapsed: 202.55 min)
+  Iter 0: Best 8859.74
+  Iter 30: Best 8415.06
+  Iter 40: Best 7760.00
+  Iter 60: Best 7738.14
+[instance_08.csv] Final: 7461.89 (13274.7s)
+
+Saved solutions/solution_08.csv (Elapsed: 423.79 min)
+  Iter 0: Best 10864.22
+  Iter 10: Best 10321.55
+  Iter 20: Best 9750.04
+  Iter 30: Best 9323.47
+  Iter 60: Best 9018.43
+  Iter 140: Best 8864.78
+  Iter 170: Best 8623.58
+[instance_09.csv] Final: 8618.87 (25297.3s)
+
+Saved solutions/solution_09.csv (Elapsed: 845.41 min)
+  Iter 0: Best 11996.89
+  Iter 50: Best 11277.01
+[instance_10.csv] Final: 11018.03 (54200.1s)
+
+Saved solutions/solution_10.csv (Elapsed: 1748.74 min)
+
+--- BATCH COMPLETE ---
+Total Duration: 1748.74 minutes.
+

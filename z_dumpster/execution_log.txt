@@ -1,0 +1,25 @@
+--- STARTING CHAMPIONSHIP (SPRINT RACE) ---
+  [Qualifier] Testing Family 1... Sprint Score: 1124.81
+  [Qualifier] Testing Family 2... Sprint Score: 1142.34
+  [Qualifier] Testing Family 3... Sprint Score: 1128.04
+  >> WINNER: Family 1 (Cost 1124.81)
+Starting Main LNS Optimization from 1124.81...
+  [System] Saved: solutions/instance_02_autosave.csv
+  [System] Saved: solutions/instance_02_autosave.csv
+  [System] Saved: solutions/instance_02_autosave.csv
+  [System] Saved: solutions/instance_02_autosave.csv
+Traceback (most recent call last):
+  File "c:\Users\oscar\OneDrive\Documentos\MARCOS_PONTS\REOP\califrais_solver_v3.py", line 543, in <module>
+    solver.run_pipeline(warm_start_path=None, lns_iters=3000, save_interval=300)
+  File "c:\Users\oscar\OneDrive\Documentos\MARCOS_PONTS\REOP\califrais_solver_v3.py", line 500, in run_pipeline
+    self.repair_regret(routes, removed)
+  File "c:\Users\oscar\OneDrive\Documentos\MARCOS_PONTS\REOP\califrais_solver_v3.py", line 251, in repair_regret
+    if r.check_feasibility(test):
+       ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\oscar\OneDrive\Documentos\MARCOS_PONTS\REOP\califrais_solver_v3.py", line 71, in check_feasibility
+    gamma = sum(self.family.fourier_cos[n] * np.cos(n * omega * curr_time) + 
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\Users\oscar\OneDrive\Documentos\MARCOS_PONTS\REOP\califrais_solver_v3.py", line 71, in <genexpr>
+    gamma = sum(self.family.fourier_cos[n] * np.cos(n * omega * curr_time) + 
+                                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
